@@ -1,0 +1,13 @@
+# Data
+pyshp>=2.3          # read TermPicks shapefile (step 1)
+geopandas>=0.14     # vector handling + CRS reprojection (steps 2,4)
+rasterio>=1.3       # raster IO + rasterize (step 4)
+shapely>=2.0
+scipy>=1.10         # distance transform for boundary weight (step 4)
+earthengine-api>=0.1  # imagery export by ImageID (step 3; needs your GEE auth)
+
+# Modelling (steps 6-8) — GPU recommended
+torch>=2.1
+segmentation-models-pytorch>=0.3   # U-Net + encoders
+transformers>=4.40                 # SegFormer baseline
+numpy
